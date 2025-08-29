@@ -74,37 +74,14 @@ El portal centraliza información académica, permite la gestión de usuarios y 
 
 ## 📸 Evidencias de Instalación 
 
-### Integrante: Melina Yangüez
+### Capturas y evidencias **Drive**
 <details>
-<summary>📂 Links a  captura de pantallas</summary>
+<summary> 📂 Links a captura de pantallas</summary>
 
-[Enlace al Drive con capturas]
+https://drive.google.com/drive/folders/13xlXNJkE0QQE0fYX6iCXPBFJqNnkha28?usp=sharing
 
 </details>
 
-### Integrante: Andrea 
-<details>
-<summary>📂 Capturas de pantalla</summary>
-
-[Enlace al Drive con capturas]
-
-</details>
-
-### Integrante: Guada
-<details>
-<summary>📂 Capturas de pantalla</summary>
-
-[Enlace al Drive con capturas]
-
-</details>
-
-### Integrante: Nahuel Cufré
-<details>
-<summary>📂 Capturas de pantalla</summary>
-
-[Enlace al Drive con capturas]
-
-</details>
 
 
 ---
