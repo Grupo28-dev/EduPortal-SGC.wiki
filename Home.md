@@ -66,10 +66,10 @@ El portal centraliza información académica, permite la gestión de usuarios y 
 
 ## 👥 Responsabilidades de los Miembros del Equipo
 - **Melina Yangüez** → Instalación inicial de WordPress, configuración del entorno y documentación en la Wiki.  
-- **Andrea** → Recolección de evidencias y capturas de pantalla de instalación/configuración.  
-- **Guada** → Apoyo en documentación, subida de imágenes y organización del Drive.  
-- **Nahuel Cufré** → Configuración del repositorio en GitHub y estructura de carpetas.  
-
+- **Andrea Jimena del Valle Palma** → Recolección de evidencias y capturas de pantalla de instalación/configuración.  
+- **Maria Guadalupe Aravena** → Apoyo en documentación, subida de imágenes y organización del Drive.  
+- **Nahuel Santiago Cufre** → Configuración del repositorio en GitHub y estructura de carpetas.
+> - ⚠️ **Danilo Oviedo** → Integrante que **NO** participa en este espacio curricular ❗⚠️
 ---
 
 ## 📸 Evidencias de Instalación 
