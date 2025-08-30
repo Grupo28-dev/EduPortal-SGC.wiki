@@ -88,4 +88,4 @@ https://drive.google.com/drive/folders/13xlXNJkE0QQE0fYX6iCXPBFJqNnkha28?usp=sha
 
 ## 📂 Repositorio y Wiki
 - **Repositorio GitHub:** `https://github.com/Grupo28-dev/EduPortal.git`  
-- **Wiki / Documentación:** `[Link al documento de evidencias en Drive]`
+- **Wiki / Documentación:** `https://docs.google.com/document/d/1ZyIVCBhH7PAZL7u49YK8IF-bzJFdSIsYg7t9e5_HWas/edit?usp=sharing`
