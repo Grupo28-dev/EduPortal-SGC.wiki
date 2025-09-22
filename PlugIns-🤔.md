@@ -9,4 +9,6 @@ __``Durante la modificación y requerimentos de la web esta sección se irá act
 
 **_Contact Form 7 y Flamingo:_** Utilizado para crear formularios de contacto con nuestro equipo de desarrolladores  📜
 
-**_WP Backup All-in-One_**: Función de crear backups en caso de necesitarlos 
+**_WP Backup All-in-One_**: Función de crear backups en caso de necesitarlos ♻️
+
+**_Duplicate Page_**: Duplica páginas, útil para conservar estilos, containers, shortcodes, etc. Ahorrando tiempo durante el diseño de las páginas 📄
