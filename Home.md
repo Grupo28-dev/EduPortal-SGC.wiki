@@ -82,6 +82,11 @@ https://drive.google.com/drive/folders/13xlXNJkE0QQE0fYX6iCXPBFJqNnkha28?usp=sha
 
 </details>
 
+--
+*Página principal (Inicio) la opción " Integrantes" con el enlace a los nombres y CV de cada integrante del grupo.
+Se realiza daily donde se acuerda nuevas tareas asignadas. 
+cada integrante deberá subir su CV a la plataforma. 
+
 
 
 ---
