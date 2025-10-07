@@ -90,9 +90,9 @@ Página principal (Inicio) la opción " Integrantes" con el enlace a los nombres
 Se realiza daily donde se acuerda nuevas tareas asignadas. 
 Cada integrante deberá subir su CV a la plataforma. 
 
-⚠️ **Melina Yangüez** → Integrante que ya no forma parte de este espacio educativo
+ **Melina Yangüez** → Integrante que ya no forma parte de este espacio educativo
 
-
+Comienzo de confección de Poster 
 
 ---
 
