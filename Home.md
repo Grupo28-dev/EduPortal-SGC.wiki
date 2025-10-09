@@ -43,34 +43,39 @@ El portal centraliza información académica, permite la gestión de usuarios y 
 ---
 
 ## 🗂 Estructura del Sitio Web
-- **Página principal (Inicio):** Presentación de la institución y acceso a secciones clave.  
-- **Nosotros:** Historia, misión, visión y equipo docente.  
-- **Oferta Académica:** Carreras, cursos y talleres con detalle.  
-- **Noticias y Novedades:** Blog con publicaciones de actualidad educativa.  
+- **Página principal (Inicio):** Sección de cursos y containers informativos.  
+- **Presentación:** Historia, misión, visión y integrantes.
+- **Tecnologías:** Sección de tecnologías que el grupo conoce, breve descripción y atajos al final. 
+- **Experiencia:** Blog con 3 proyectos académicos realizados por el grupo. 
 - **Contacto:** Formulario de contacto, dirección y redes sociales.  
+- **Integrantes:** Curriculum diseñado y adjuntado por cada integrante 
 
 ---
 
 ## 📌 Plan de Menú (WordPress)
 - **Inicio**  
-- **Nosotros**  
-  - Historia  
-  - Equipo Docente  
-- **Oferta Académica**  
-  - Carreras  
-  - Cursos  
-- **Noticias**  
+- **Integrantes**  
+  - Nahuel Santiago Cufre  
+  - Andrea Jimena del Valle Palma
+  - Maria Guadalupe Aravena
+- **Tecnologías**  
+  - Python  
+  - SQL
+  - Wordpress
+  - CSS
+  - JavaScript
+  - HTML  
+- **Experiencia**  
 - **Contacto**  
 
 ---
 
-## 👥 Responsabilidades de los Miembros del Equipo
-- **Melina Yangüez** → Instalación inicial de WordPress, configuración del entorno y documentación en la Wiki.  
+## 👥 Responsabilidades de los Miembros del Equipo  
 - **Andrea Jimena del Valle Palma** → Recolección de evidencias y capturas de pantalla de instalación/configuración.  
 - **Maria Guadalupe Aravena** → Apoyo en documentación, subida de imágenes y organización del Drive.  
-- **Nahuel Santiago Cufre** → Configuración del repositorio en GitHub y estructura de carpetas.
+- **Nahuel Santiago Cufre** → Configuración del repositorio en GitHub, estructura de carpetas, construcción de sitio en Wordpress
 > - ⚠️ **Danilo Oviedo** → Integrante que **NO** participa en este espacio curricular ❗⚠️
----
+> - ⚠️ **Melina Yangüez** → Integrante que **dejó** la tecnicatura ❗⚠️
 
 ## 📸 Evidencias de Instalación 
 
@@ -90,7 +95,6 @@ Página principal (Inicio) la opción " Integrantes" con el enlace a los nombres
 Se realiza daily donde se acuerda nuevas tareas asignadas. 
 Cada integrante deberá subir su CV a la plataforma. 
 
- **Melina Yangüez** → Integrante que ya no forma parte de este espacio educativo
 
 Comienzo de confección de Poster 
 
