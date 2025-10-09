@@ -30,10 +30,16 @@ El portal centraliza información académica, permite la gestión de usuarios y 
 ---
 
 ## 🚀 Uso del Sitio
+
+***
+__Ejecución local__
 - **Administrador:** [http://localhost/TuNombreDeGrupo/wp-admin](http://localhost/TuNombreDeGrupo/wp-admin)  
 - Funciones: crear páginas/posts, gestionar usuarios, personalizar menú.  
 - **Visitante:** [http://localhost/TuNombreDeGrupo](http://localhost/TuNombreDeGrupo)  
 
+__Ejecución online (InfinityFree)__
+- **Administrador:** [https://edu-portal.rf.gd/wp-admin/](https://edu-portal.rf.gd/wp-admin/)  
+- **Visitante:** [https://edu-portal.rf.gd/](https://edu-portal.rf.gd/)
 ---
 ## 📑 Índice
 - [Estructura del Sitio Web](#-estructura-del-sitio-web)
